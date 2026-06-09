@@ -1,0 +1,560 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/conveyors/protos/ConveyorBelt.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/solids/protos/SolidBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/PlasticCrate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/devices/robotiq/protos/Robotiq3fGripper.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Ceiling.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Roughcast.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/CeilingLight.proto"
+
+WorldInfo {
+  basicTimeStep 8
+}
+Viewpoint {
+  fieldOfView 0.7
+  orientation -0.15276141433853094 0.057540244911745544 0.9865865752709124 2.429993248644067
+  position 4.416054570788856 -4.2075850992408155 2.066115160482762
+  follow "UR5e"
+  followType "Pan and Tilt Shot"
+  ambientOcclusionRadius 1
+  bloomThreshold 15
+}
+Floor {
+  size 13 13
+  appearance Parquetry {
+    type "dark strip"
+    textureTransform PBRAppearance {
+      baseColor 0 0 0
+      baseColorMap ImageTexture {
+      }
+      metalness 0.5
+      emissiveColor 1 0 0
+    }
+  }
+}
+Wall {
+  translation -6.4 0 0
+  size 0.2 13 2.4
+}
+Wall {
+  translation 6.39 0 0
+  name "wall(1)"
+  size 0.2 13 2.4
+}
+Ceiling {
+  size 13 13
+  appearance Roughcast {
+    colorOverride 0.5 0.5 0.5
+    textureTransform TextureTransform {
+      scale 13 13
+    }
+  }
+  locked FALSE
+}
+CeilingLight {
+  translation 3.15 -4.54 2.4
+  name "ceiling light(1)"
+  pointLightIntensity 9
+}
+CeilingLight {
+  translation 3.15 3.52 2.4
+  name "ceiling light(3)"
+  pointLightIntensity 9
+}
+CeilingLight {
+  translation -4.71 -4.41 2.4
+  name "ceiling light(2)"
+  pointLightIntensity 9
+}
+CeilingLight {
+  translation -4.71 3.18 2.4
+  name "ceiling light(4)"
+  pointLightIntensity 9
+}
+Wall {
+  translation -0.0199989 6.45 0
+  rotation 0 0 1 -1.5707953071795862
+  name "wall(2)"
+  size 0.2 13 2.4
+}
+Wall {
+  translation -0.0199512 -6.59 0
+  rotation 0 0 1 1.5708
+  name "wall(3)"
+  size 0.2 13 2.4
+}
+PlasticCrate {
+  translation 1.11246 -1.03467 7.26086e-14
+  name "plastic crate(1)"
+  size 0.6 0.6 0.05
+  color 0.611765 0.611765 0.611765
+}
+PlasticCrate {
+  translation -0.249928 0.69072 7.72715e-14
+  rotation 0 0 -1 1.5708
+  size 0.6 0.6 0.05
+  color 0 0 0
+}
+PlasticCrate {
+  translation 0.359178 -1.47438 -6.33545e-06
+  rotation 1 0 0 4.692820414042842e-06
+  name "plastic crate(2)"
+  size 0.6 0.6 0.05
+  color 1 1 1
+}
+SolidBox {
+  translation 0.084366 -0.363085 0.04
+  size 0.5 0.2 0.3
+  appearance PBRAppearance {
+    baseColor 0 0 0
+    baseColorMap ImageTexture {
+      url [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/worlds/textures/tagged_wall.jpg"
+      ]
+      filtering 2
+    }
+    roughness 0.5
+  }
+}
+UR5e {
+  hidden position_0_0 -4.022714869669091e-05
+  hidden rotation_1 0 0 -0.9999999999999999 0.00033462496319962303
+  hidden position_1_0 9.929558714134954e-07
+  hidden linearVelocity_1 1.700124964462944e-05 8.085217203390968e-07 1.2643342970381822e-05
+  hidden angularVelocity_1 4.549228665505562e-06 -1.0772717983974174e-05 3.78375687532405e-05
+  hidden rotation_2 0 1 0 1.5708716542225094
+  hidden position_2_0 -1.4678948307659708e-05
+  hidden linearVelocity_2 2.6923109544834832e-05 9.148744322272978e-06 6.283172789292235e-05
+  hidden angularVelocity_2 7.278719455753805e-06 -0.0001724454474984384 3.531301936275881e-05
+  hidden rotation_3 0 1 0 9.716014178480452e-06
+  hidden position_3_0 -6.753735367282939e-05
+  hidden linearVelocity_3 4.778197899969387e-05 2.2062904995140723e-05 0.0001481714240012393
+  hidden angularVelocity_3 1.17376668640862e-05 -0.0002443905231173505 3.0302795885622207e-05
+  hidden rotation_4 0 1 0 1.5707285764209635
+  hidden position_4_0 0.04592597158844728
+  hidden linearVelocity_4 6.091741890403554e-05 3.0287691204830683e-05 0.0002224986784683099
+  hidden angularVelocity_4 1.6481946109989174e-05 0.0004246243697746354 2.497218249869453e-05
+  hidden rotation_5 0 0 1 0.045925971588449827
+  hidden position_5_0 1.3518761594657787e-05
+  hidden linearVelocity_5 3.484330338503859e-05 3.310749457788694e-05 0.00023569010202208418
+  hidden angularVelocity_5 1.990585177018314e-05 0.0004235553578637429 0.012800816136051824
+  hidden rotation_6 0 0.9999999999999999 0 1.4517922305422475e-05
+  hidden linearVelocity_6 -0.0015043914975085017 8.663532491171518e-05 0.0002494155014523987
+  hidden angularVelocity_6 3.209127127023552e-05 0.0006246343443180286 0.01279757724597115
+  hidden position_12_0 7.549372418376648e-05
+  hidden position_12_1 -5.512576363476847e-05
+  hidden position_12_2 0.04950367493839005
+  hidden rotation_13 0.7068252245720352 0.707388225112465 2.9680440663512906e-05 3.1416514033607434
+  hidden position_13_0 0.04952264593653433
+  hidden linearVelocity_13 -0.002019190015447369 0.0006650755727269038 0.00022695178126179915
+  hidden angularVelocity_13 8.095984234888153e-05 0.0006224081636257108 0.012798536041528679
+  hidden rotation_14 0 0 1 2.2645823706854025e-05
+  hidden position_14_0 3.627805326566709e-08
+  hidden linearVelocity_14 -0.0022772823604243772 0.0006517388114940656 0.00023384233890614965
+  hidden angularVelocity_14 8.084591581733957e-05 0.000622496584774482 0.012802539875407509
+  hidden rotation_15 0 0 -1 0.5199999637219234
+  hidden position_15_0 -0.0522999999779388
+  hidden linearVelocity_15 -0.002904088062745478 0.0010319719334901524 0.00021891579830035502
+  hidden angularVelocity_15 8.084584427545856e-05 0.0006224966243233165 0.012802576773179438
+  hidden linearVelocity_16 -0.003328561859857783 0.0012949507728539369 0.00020855059222886973
+  hidden angularVelocity_16 8.084584417697022e-05 0.0006224966222641838 0.01280257655290379
+  hidden rotation_17 0.706825225100004 0.7073882250155624 -1.648214314027003e-05 3.1415590046917945
+  hidden position_17_0 0.04952291076990486
+  hidden linearVelocity_17 -0.0019712443814314208 0.0006899541459391377 0.00020973776865204836
+  hidden angularVelocity_17 2.9119679159934465e-05 0.0006246724698960054 0.012798280407291605
+  hidden rotation_18 0 0 1 2.2910757034796506e-05
+  hidden position_18_0 3.917341158935769e-08
+  hidden linearVelocity_18 -0.0022264101901779826 0.0007037506133936459 0.00019837748162216393
+  hidden angularVelocity_18 2.9166609459536276e-05 0.0006245681866749947 0.012801555333166072
+  hidden rotation_19 0 0 -1 0.5199999608265811
+  hidden position_19_0 -0.052302160905851776
+  hidden linearVelocity_19 -0.00285316959797485 0.001083953902299027 0.00018087514026528262
+  hidden angularVelocity_19 2.916653458503898e-05 0.000624568213230716 0.012801632613390204
+  hidden rotation_20 0 0 -1 2.159589053928041e-06
+  hidden linearVelocity_20 -0.003277611084723858 0.0013469127687310775 0.00016876658404051613
+  hidden angularVelocity_20 2.916653434600186e-05 0.0006245682111837214 0.012801632392873918
+  hidden rotation_21 0 0 1 3.675485514002566e-06
+  hidden position_21_0 6.7325816772160206e-06
+  hidden linearVelocity_21 -0.002278015277025366 -0.00046818696143048974 0.0002921413756255258
+  hidden angularVelocity_21 3.246895358232788e-05 0.000625060473260326 0.01279216072448207
+  hidden rotation_22 0 0 -1 0.5199932674181392
+  hidden position_22_0 -0.0523000000222444
+  hidden linearVelocity_22 -0.00292852232357909 -0.0008050398389209634 0.0003098685327485955
+  hidden angularVelocity_22 3.2468732641076836e-05 0.0006250603529398763 0.012792084909676888
+  hidden linearVelocity_23 -0.0033694214477831574 -0.0010385799363593648 0.0003221438896655935
+  hidden angularVelocity_23 3.246873229929414e-05 0.0006250603507689317 0.012792084689276118
+  translation -0.0039223 -0.32734 0.2
+  rotation 0 0 1 -5.307179586466759e-06
+  controller "IK"
+  toolSlot [
+    Emitter {
+      name "emitter(1)"
+      channel 3
+    }
+    Receiver {
+      channel 2
+    }
+    Emitter {
+      channel 3
+    }
+    Camera {
+      translation 4.35597e-07 0.03 0.0399992
+      rotation 0.70710528118436 0.707108281185553 3.3905113482557537e-09 3.14159
+      recognitionColors [
+        1 1 0
+        0 0 1
+        1 0 0
+      ]
+      fieldOfView 0.6
+      width 480
+      height 320
+      focus Focus {
+      }
+      recognition Recognition {
+        maxRange 5
+        frameThickness 5
+        segmentation TRUE
+      }
+    }
+    DistanceSensor {
+      translation 1.26448e-07 0.13 0.04
+      rotation 0 0 1 1.57079
+      recognitionColors [
+        1 1 0
+        0 0 1
+        1 0 0
+      ]
+    }
+    Robotiq3fGripper {
+    }
+  ]
+}
+Solid {
+  translation 0.8175689988916841 4.648433648257352 0.046048384818981346
+  rotation 0.7070688521113818 -0.009391731256744137 -0.7070823387399051 3.1227795966245164
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0 0
+        baseColorMap ImageTexture {
+          url [
+            ""
+          ]
+        }
+        roughness 0.6
+        metalness 0
+        emissiveColor 1 0 0
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+  ]
+  name "solid(4)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+    damping Damping {
+    }
+  }
+  recognitionColors [
+    1 0 0
+  ]
+  linearVelocity 1.5744113350699866e-05 1.0793351220077518e-05 1.381896755405096e-05
+  angularVelocity -0.00024235984563477243 0.00021944715071552334 7.717137600771032e-05
+}
+Robot {
+  translation 0 1.25 0
+  children [
+    Receiver {
+      channel 1
+    }
+  ]
+  controller "spawner"
+  supervisor TRUE
+}
+Robot {
+  translation 0.57 3.39 0.24
+  children [
+    Receiver {
+      channel 3
+    }
+    Emitter {
+      channel 2
+    }
+    Camera {
+      width 800
+      height 450
+    }
+  ]
+  name "robot(1)"
+  controller "cameras"
+  supervisor TRUE
+}
+Robot {
+  translation 0.82 4.63 0.23
+  rotation 0 0 -1 1.5708
+  children [
+    Receiver {
+      channel 3
+    }
+    Emitter {
+      channel 2
+    }
+    Camera {
+      width 800
+      height 450
+    }
+  ]
+  name "robot(4)"
+  controller "cameras"
+  supervisor TRUE
+}
+Robot {
+  translation 1.01 2.15 0.23
+  rotation 0 0 1 3.14159
+  children [
+    Emitter {
+      channel 2
+    }
+    Camera {
+      width 800
+      height 450
+    }
+    Receiver {
+      channel 3
+    }
+  ]
+  name "robot(2)"
+  controller "cameras"
+  supervisor TRUE
+}
+Robot {
+  translation 0.8 1.41 0.58
+  rotation 0 0 1 3.14159
+  children [
+    Receiver {
+      channel 3
+    }
+    Camera {
+      translation -5.5098e-07 0 -0.15
+      rotation 0 1 0 1.5708
+      width 800
+      height 450
+    }
+    Emitter {
+      channel 2
+    }
+  ]
+  name "robot(3)"
+  controller "cameras"
+  supervisor TRUE
+}
+ConveyorBelt {
+  hidden translation_1 0.00032277193356700096 -9.173098961201553e-06 0.13530092279066586
+  hidden rotation_1 0.00676736055755077 0.999877503788852 -0.014113123256678609 0.0008040180037783122
+  hidden linearVelocity_1 2.431632924845649e-06 -1.3895956699898849e-05 -4.486307331490019e-06
+  hidden angularVelocity_1 -1.8400803513518417e-05 -3.2380389027442748e-06 -1.6874296083842168e-05
+  translation 0.807413 2.19464 1.03057e-13
+  rotation 0 0 -0.9999999999999999 1.5707953071795862
+  size 5 0.3 0.18
+  speed 0.15
+}
+Robot {
+  translation -2.59 0.04 0
+  children [
+    Display {
+      width 1960
+      height 1280
+    }
+  ]
+  name "robot(5)"
+}
+DEF BOX_A_6 Solid {
+  translation 1.2216943168483219 -2.007663770563874 0.04995094999999399
+  rotation -0.9806419309423205 -0.19580960976856374 2.876437304711085e-14 3.141592653589792
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.55 0.4
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+    Pose {
+      translation -0.051000000000000004 0 0
+      rotation 0 1 0 -1.5708
+      children [
+        Shape {
+          appearance Appearance {
+            texture ImageTexture {
+              url [
+                "C:/Users/HP/Documents/my_project/controllers/spawner/qrcode_BOX_A.png"
+              ]
+            }
+          }
+          geometry Plane {
+            size 0.06 0.06
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 0.051000000000000004
+      rotation 0 1 0 0
+      children [
+        Shape {
+          appearance Appearance {
+            texture ImageTexture {
+              url [
+                "C:/Users/HP/Documents/my_project/controllers/spawner/qrcode_BOX_A.png"
+              ]
+            }
+          }
+          geometry Plane {
+            size 0.06 0.06
+          }
+        }
+      ]
+    }
+  ]
+  name "solid(7)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+    density 500
+  }
+  linearVelocity -8.91958887363369e-14 -1.5508110669041625e-14 1.893977049551463e-13
+  angularVelocity 3.1019997699460117e-13 -1.7840025344336687e-12 3.102130212884519e-17
+}
+DEF BOX_B_8 Solid {
+  translation 0.6839368249428025 -0.032628785570555055 0.24451267995631304
+  rotation -0.20311846594218566 -0.20884843727027463 0.9566217742885937 1.6643336301622793
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.55 0.4
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+    Pose {
+      translation -0.051000000000000004 0 0
+      rotation 0 1 0 -1.5708
+      children [
+        Shape {
+          appearance Appearance {
+            texture ImageTexture {
+              url [
+                "C:/Users/HP/Documents/my_project/controllers/spawner/qrcode_BOX_B.png"
+              ]
+            }
+          }
+          geometry Plane {
+            size 0.06 0.06
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0.051000000000000004 0
+      rotation 1 0 0 -1.5708
+      children [
+        Shape {
+          appearance Appearance {
+            texture ImageTexture {
+              url [
+                "C:/Users/HP/Documents/my_project/controllers/spawner/qrcode_BOX_B.png"
+              ]
+            }
+          }
+          geometry Plane {
+            size 0.06 0.06
+          }
+        }
+      ]
+    }
+  ]
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+    density 500
+  }
+  linearVelocity -0.0020276696272041594 -0.0004649539890206327 0.0003843423760463842
+  angularVelocity -0.0024054375458499784 -0.020958249393718903 -0.011400953403614328
+}
+DEF BOX_A_11 Solid {
+  translation 0.8050857499934874 4.320292617130782 0.23096619873485638
+  rotation 0.9998192938989034 -0.01877277983871072 -0.002993707505019803 0.0001469970533910131
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.7 0.55 0.4
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.1 0.1 0.1
+      }
+    }
+    Pose {
+      translation 0 0.051000000000000004 0
+      rotation 1 0 0 -1.5708
+      children [
+        Shape {
+          appearance Appearance {
+            texture ImageTexture {
+              url [
+                "C:/Users/HP/Documents/my_project/controllers/spawner/qrcode_BOX_A.png"
+              ]
+            }
+          }
+          geometry Plane {
+            size 0.06 0.06
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0 0 0.051000000000000004
+      rotation 0 1 0 0
+      children [
+        Shape {
+          appearance Appearance {
+            texture ImageTexture {
+              url [
+                "C:/Users/HP/Documents/my_project/controllers/spawner/qrcode_BOX_A.png"
+              ]
+            }
+          }
+          geometry Plane {
+            size 0.06 0.06
+          }
+        }
+      ]
+    }
+  ]
+  name "solid(2)"
+  boundingObject Box {
+    size 0.1 0.1 0.1
+  }
+  physics Physics {
+    density 500
+  }
+  linearVelocity 3.2119086179526774e-05 -0.15106914892778003 0.031074872277949108
+  angularVelocity 0.020620720080346877 -8.769552432557056e-05 -1.6830442403947816e-05
+}
